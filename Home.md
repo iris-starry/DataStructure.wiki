@@ -9,33 +9,24 @@
 
 ### 1.1.2 자료구조의 정의
 컴퓨터 내부에서 형성된 자료와 자료의 논리적 관계이다. 선언문으로 준비하는 기본 자료구조, 기본 자료구조에서 파생된 파생 자료구조 프로그래밍으로 구현하여야 하는 사용자 정의 자료구조로 분류할 수 있다. 
-<style type="text/css">
-.tg  {border-collapse:collapse;border-spacing:0;}
-.tg td{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg th{border-color:black;border-style:solid;border-width:1px;font-family:Arial, sans-serif;font-size:14px;
-  font-weight:normal;overflow:hidden;padding:10px 5px;word-break:normal;}
-.tg .tg-0pky{border-color:inherit;text-align:left;vertical-align:top}
-</style>
 <table class="tg">
 <thead>
   <tr>
-    <th class="tg-0pky" rowspan="2">ㅇㄹ</th>
-    <th class="tg-0pky" rowspan="2">dㄹ</th>
-    <th class="tg-0pky">f</th>
-    <th class="tg-0pky">f</th>
+    <th class="tg-0pky" rowspan="2">기본 자료구조</th>
+    <th class="tg-0pky" rowspan="2">파생 자료구조</th>
+    <th class="tg-0pky" colspan="2">사용자 정의 자료구조(코드로 구현)</th>
   </tr>
   <tr>
-    <th class="tg-0pky">f</th>
-    <th class="tg-0pky">f</th>
+    <th class="tg-0pky">선형</th>
+    <th class="tg-0pky">비선형</th>
   </tr>
 </thead>
 <tbody>
   <tr>
-    <td class="tg-0pky">f</td>
-    <td class="tg-0pky">f</td>
-    <td class="tg-0pky">f</td>
-    <td class="tg-0pky">f</td>
+    <td class="tg-0pky">숫자(정수, 실수)문자</td>
+    <td class="tg-0pky">문자열, 배열, 구조체, 포인터</td>
+    <td class="tg-0pky">연결 리스트, 스택, 큐</td>
+    <td class="tg-0pky">트리, 그래프</td>
   </tr>
 </tbody>
 </table>
