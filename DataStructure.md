@@ -115,3 +115,5 @@
 
 
 https://github.com/iris-starry/DataStructure/blob/master/DataStructure/PrimeNumber.c/🧾-WEEK-1-팀-회고록
+
+[[COS PRO 2급-Python] 학생의 등수 구하기](https://github.com/iris-starry/DataStructure/blob/master/DataStructure/PrimeNumber.c)
