@@ -113,7 +113,4 @@
 [공간복잡도] 데이터 수에 따라 주기억장치 사용량을 가늠할 수 있는 O 표기법
 예를 들어, 공간복잡도가 O(n), 데이터 타임은 4byte 정수일 때, 데이터 수가 100개면 주기억장치는 400byte, 1,000개면 4,000byte가 필요함
 
-
-https://github.com/iris-starry/DataStructure/blob/master/DataStructure/PrimeNumber.c/🧾-WEEK-1-팀-회고록
-
-[[COS PRO 2급-Python] 학생의 등수 구하기](https://github.com/iris-starry/DataStructure/blob/master/DataStructure/PrimeNumber.c)
+### [a ~ b 구간의 소수 구하기 2가지 방법 효과](https://github.com/iris-starry/DataStructure/blob/master/DataStructure/PrimeNumber.c)
