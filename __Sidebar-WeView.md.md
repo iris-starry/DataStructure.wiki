@@ -1,4 +1,4 @@
-//
+DataStructure
 
 <details>
 <summary>📝 1주차 주간 회고</summary>
