@@ -115,3 +115,5 @@
 
 #### [a ~ b 구간의 소수 구하기 2가지 방법 효과성](https://github.com/iris-starry/DataStructure/blob/master/DataStructure/PrimeNumber.c)
 
+### 1.2.5 알고리즘의 예
+
